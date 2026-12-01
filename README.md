@@ -7,6 +7,42 @@ ATLAS Editorial is an independent digital magazine concept exploring architectur
 
 Developed as a front-end portfolio project, ATLAS demonstrates semantic HTML5, accessible web architecture, responsive design, technical SEO, and performance optimization using native web technologies.
 
+
+
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_ATLAS-2E7D32?style=for-the-badge)](https://gracyehez.github.io/ATLAS/)
+
+**Website:** https://gracyehez.github.io/ATLAS/
+
+### Production Lighthouse Results
+
+The published homepage was independently tested on GitHub Pages.
+
+| Category | Score |
+|---|---:|
+| Performance | 98/100 |
+| Accessibility | 100/100 |
+| Best Practices | 100/100 |
+| SEO | 100/100 |
+| Agentic Navigation | 2/2 |
+
+| Performance Metric | Result |
+|---|---:|
+| First Contentful Paint | 1.7 s |
+| Largest Contentful Paint | 2.1 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0 |
+| Speed Index | 1.7 s |
+
+Production results refer to the published homepage.
+The individual page results below were recorded in the local development environment.
+
+**Deployment:** GitHub Pages
+
+---
+
+
 ---
 
 ## Project Overview
